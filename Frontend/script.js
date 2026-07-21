@@ -13,7 +13,7 @@ form.addEventListener("submit", async (e) => {
         message: formData.get("message"),
     };
 
-    const response = await fetch("http://localhost:8080/contact", {
+    const response = await fetch("https://ibrahim-portfolio-pnym.onrender.com/contact", {
         method: "POST",
         headers: {
             "Content-Type": "application/json",
